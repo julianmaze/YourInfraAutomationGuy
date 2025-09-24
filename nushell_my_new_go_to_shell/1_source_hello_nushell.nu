@@ -1,0 +1,1 @@
+$env.HELLO_NUSHELL = "Hello, Nushell!"
