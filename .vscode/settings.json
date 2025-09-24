@@ -1,0 +1,6 @@
+{
+  "[nushell]": {
+    "editor.defaultFormatter": "TheNuProjectContributors.vscode-nushell-lang",
+    "editor.formatOnSave": true
+  }
+}
